@@ -4,7 +4,7 @@
 export const site = {
   name: 'Alessandro Lombardi',
   title: 'Unreal Engine C++ Developer',
-  bio: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.',
+  bio: "I'm Alessandro Lombardi. I hold a master's degree in Aerospace Engineering and currently work as a backend developer in the financial/enterprise sector. I would like to move into game development. Over the last few years I have been working extensively with C++ and Unreal Engine 5, with a particular fondness for UI. I also have a background as a self-taught sound designer, having used FMOD and MetaSounds.",
   email: '',
   linkedin: 'https://www.linkedin.com/in/alessandrolombardi1',
   github: 'https://github.com/Xander089',
